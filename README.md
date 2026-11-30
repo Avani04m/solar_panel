@@ -83,6 +83,18 @@ The following results were obtained on the test dataset:
 
 MobileNetV2 achieved the highest test accuracy and macro F1-score among the evaluated models.
 
+## Dataset
+
+The dataset used in this project contains images of different solar panel conditions and is used for training, validation and testing the deep learning models.
+
+**Download Dataset:** [Solar Panel Dataset (Google Drive)](https://drive.google.com/file/d/1a19QzB5SuRHECr18uAMHE56N9W12oM1k/view?usp=drive_link)
+
+### Dataset Instructions
+1. Download the ZIP file using the Google Drive link above.
+2. Extract the ZIP file.
+3. Update the dataset path in the notebook according to your local directory.
+4. Run the notebook cells sequentially.
+
 ## Repository Structure
 
 ```text
@@ -90,11 +102,6 @@ solar_panel/
 │
 ├── solar_p.ipynb
 ├── README.md
-│
-└── Data/
-    ├── class_1/
-    ├── class_2/
-    └── class_3/
 ```
 
 *The dataset is not included in this repository and needs to be downloaded or added separately.*
